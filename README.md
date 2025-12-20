@@ -1,9 +1,5 @@
-<h1 align="center">Hi 👋, I'm Aleksandr Vinichenko</h1>
-<h3 align="center">A passionate programmer</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vinipux28&label=Profile%20views&color=0e75b6&style=flat" alt="vinipux28" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vinipux28" alt="vinipux28" /></a> </p>
+<h1 align="center">Hi 👋, I'm Oleksandr Vinichenko</h1>
+<h3 align="center">Bridging the gap between scientific rigor and software architecture</h3>
 
 - 🔭 I’m currently working on [Dotlink](https://github.com/vinipux28/DotLink) and [Synthi IDE](https://github.com/AMKolev22/synthi-ide)
 
@@ -49,8 +45,5 @@
   </div>
 
   <br clear="all"/>
-
-  <a href="https://github.com/vinipux28">
-      <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vinipux28&show_icons=true&locale=en&layout=compact&theme=dark&v=8&include_all_commits=true&count_private=true" alt="vinipux28" />
   </a>
 </div>
