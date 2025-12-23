@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Oleksandr Vinichenko</h1>
 <h3 align="center">Bridging the gap between scientific rigor and software architecture</h3>
 
-- 🔭 I’m currently working on [Dotlink](https://github.com/vinipux28/DotLink) and [Synthi IDE](https://github.com/AMKolev22/synthi-ide)
+- 🔭 I’m currently working on [Dotlink](https://github.com/vinipux28/DotLink) and [Synthi IDE](https://github.com/Synthi-Inc)
 
 - 🌱 I’m currently learning: **ASP.NET, Java**
 
