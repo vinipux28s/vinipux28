@@ -24,26 +24,6 @@
 
 <div align="center">
     <a href="https://github.com/vinipux28">
-        <img align="left" src="https://github-readme-stats.vercel.app/api?username=vinipux28&show_icons=true&locale=en&theme=dark&v=8&include_all_commits=true&count_private=true&layout=compact" alt="vinipux28" />
-    </a>
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <br />
-    <a href="https://github.com/VOOleksandrov22">
-        <img align="left" src="https://github-readme-stats.vercel.app/api?username=VOOleksandrov22&show_icons=true&locale=en&theme=dark&v=8&acc=2&include_all_commits=true&count_private=true&layout=compact" alt="VOOleksandrov22" />
-    </a>
-    <br clear="both"/>
-    
-  <div align="left" style="margin-top: -30px; margin-right: 5px;">
-      <span style="font-size: 12px; color: #a9a9a9;">(second account)</span>
-  </div>
-
-  <br clear="all"/>
+        <img src="https://github-readme-stats-multiuser-two.vercel.app/api?usernames=vinipux28,VOOleksandrov22&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Stats of vinipux28 & VOOleksandrov22"/>
   </a>
 </div>
