@@ -24,6 +24,6 @@
 
 <div align="center">
     <a href="https://github.com/vinipux28">
-        <img src="https://github-readme-stats-multiuser-two.vercel.app/api?usernames=vinipux28,VOOleksandrov22&show_icons=true&theme=radical&include_all_commits=true&count_private=true&v=1" alt="Stats of vinipux28 & VOOleksandrov22"/>
+        <img src="https://github-readme-stats-multiuser-two.vercel.app/api?usernames=vinipux28,VOOleksandrov22&show_icons=true&theme=radical&include_all_commits=true&count_private=true&v=2" alt="Stats of vinipux28 & VOOleksandrov22"/>
   </a>
 </div>
