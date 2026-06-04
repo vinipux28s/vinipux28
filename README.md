@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Oleksandr Vinichenko</h1>
 <h3 align="center">Bridging the gap between scientific rigor and software architecture</h3>
 
-- 🔭 I’m currently working on [Dotlink](https://github.com/vinipux28/DotLink) and [Synthi IDE](https://github.com/Synthi-Inc)
+- 🔭 I’m currently working on [Motion](https://github.com/vinipux28/motion) and [Dotlink](https://github.com/vinipux28/DotLink)
 
 - 🌱 I’m currently learning: **ASP.NET, Java**
 
-- 👨‍💻 All of my projects are available at: [Coming soon...](Coming soon...)
+- 👨‍💻 All of my projects are available at: [oleksandr-vinichenko.xyz](https://oleksandr-vinichenko.xyz/)
 
 - 📫 How to reach me: **Any social media on this page**
 
